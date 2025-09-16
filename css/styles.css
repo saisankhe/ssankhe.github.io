@@ -1,0 +1,180 @@
+/*h2, p {
+    margin: 10px;
+  }*/
+  
+  /*NAVIGATION*/
+body{
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background-color: #fffdf6;
+  line-height: 1.6;
+}
+  /*navigation bar*/
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background: #512D38;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,3);
+    font-style:normal;
+  }
+  
+  /*Navigation text*/
+  ul li a {
+    display: block;
+    color: white;
+    padding: 20px;
+    text-decoration: none;
+
+    margin:0;
+    
+  }
+  
+  ul li a:hover {
+    background-color: #bf9b30;
+  }
+
+  /*MAIN HEADER*/
+
+#main_h1{
+  font-size:40px;
+  color: yellow;
+  margin-bottom: 8px;
+}
+.first-block{
+    margin: 0;
+    padding: 200px;
+    background-color: white;
+    text-align: center;
+    background-image: url("diwali-index.png"); 
+}
+
+#text{
+  text-align: center;
+  background-color: beige;
+  margin: 0;
+  padding: 40px;
+  color: purple;
+}
+
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+th, td{
+  border: 1px;
+  border-color: orange;
+  border-style: solid;
+}
+
+footer {
+  margin:0;
+  background: maroon;
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  border-top: 2px solid goldenrod;
+}
+
+.diwali, .holi, .ganesh-chaturthi{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 100px;
+  color: white;
+  justify-content: center;
+  padding: 50px;
+}
+
+.diwali img, .holi img, .ganesh-chaturthi img{
+  height: 500px;
+  width: 500px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.festival-pictures{
+  text-align: center;
+  color: #b10065;
+}
+
+.diwali{
+  background-color: #ff9933;
+}
+
+.holi{
+  background-color: #ff69b4;
+}
+
+.ganesh-chaturthi{
+  background-color:  #ff9933;
+}
+
+
+.festival-table{
+  width: 900px;
+  margin: 40px auto;
+  color: black;
+  border-collapse: collapse;
+  font-size: 16px;
+  border-radius:12px;
+  background-color: #fffdf6;
+  text-align: center;
+}
+
+.festival-table th{
+  padding: 100px;
+  vertical-align: top;
+  width:200px;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.festival-table tr{
+  padding: 100px;
+  vertical-align: top;
+  width:200px;
+  font-size: 20px;
+}
+
+
+
+form{
+  margin: 40px auto;
+  padding: 30px;
+}
+
+.gallery{
+  background-color: beige;
+}
+
+
+#gallery-h2{
+  font-size: xx-large;
+  text-align: center;
+  color: #512D38;
+}
+
+#formh1{
+  text-align: center;
+  padding: 10px;
+}
+
+.maps{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 40px;
+}
+
+#mapsh1{
+  text-align: center;
+  padding: 10px;
+}
+
+#info, #fav, #more_info, #comments{
+  font-style: bold;
+}

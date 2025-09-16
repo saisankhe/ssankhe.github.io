@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<title>Seasons of Joy</title>
+
+<meta name="author" content="Sai Sankhe"/>
+<meta name="description" content="Asks the user about their favourite festival" />
+<meta name="keywords" content="festivals, celebration, culture, India" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<link href="css/styles.css" type="text/css" rel="stylesheet" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="images.html">Gallery</a></li>
+    <li><a href="table.html">About the Festivals</a></li>
+    <li><a href="form.html">Your Picks</a></li>
+    <li><a href="map.html">Celebrate With Us</a></li>
+</ul>
+
+<h1 id="formh1">Share your favourite memories and attend the festivals!</h1>
+
+ <form action="#" method="post" novalidate>
+        <fieldset id="info">
+          <legend id="your_info">Your Info</legend>
+
+          <p>
+            <label for="name">Name:</label>
+            <input id="name" name="name" type="text" required>
+          </p>
+    
+          <p>
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="email" required>
+          </p>
+        </fieldset>
+    
+        <fieldset id="festival">
+          <legend id="fav">Festival Details</legend>
+          <p>
+            <label for="festival">Favorite festival:</label>
+            <input id="festival" name="festival" list="festival-list" type="text" placeholder="e.g., Christmas">
+            <datalist id="festival-list">
+              <option value="Diwali">
+              <option value="Holi">
+              <option value="Christmas">
+              <option value="Other">
+            </datalist>
+          </p>
+  
+          <fieldset>
+            <legend id="more_info">If CMU had a celebration of your favourite festival, would you attend it?</legend>
+            <p>
+              <input id="yes" name="type" type="radio" value="yes" required>
+              <label for="yes">Yes</label>
+            </p>
+            <p>
+              <input id="no" name="type" type="radio" value="no">
+              <label for="No">No</label>
+            </p>
+
+            <p>
+              <input id="maybe" name="type" type="radio" value="maybe">
+              <label for="maybe">Maybe</label>
+            </p>
+          </fieldset>
+    
+          <p>
+            <label for="comments">Tell Me More! Why do you like this festival?</label><br><br>
+            <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Why do you like it?"></textarea>
+          </p>
+        </fieldset>
+
+        <p><button type="submit">Send</button></p>
+      </form>
+</body>
+
+<footer>
+    <p>Created by Sai Sankhe</p>
+    <p>contact: saisankhe16@gmail.com</p>
+</footer>
+</html>
